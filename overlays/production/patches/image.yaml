@@ -1,3 +1,3 @@
 - op: replace
   path: "/spec/template/spec/containers/0/image"
-  value: ghcr.io/diwise/context-broker@sha256:86b69a97916da00634b41e1634312e5008f96b8b0aa90fd60573a3d7af3e51c7
+  value: ghcr.io/diwise/context-broker@sha256:6a0915770ed685bf0ae2ab5a658edb34181e884d96b72eefd0166eea5cd2b3ec
